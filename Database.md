@@ -1,0 +1,227 @@
+# Structure
+
+### Tables list
+
+1. users
+    - id
+    - name
+    - email
+    - password
+    - email-verified_at
+    - remember_token
+    - created_at
+    - updated_at
+2. ability
+    - id
+    - character_id
+    - name
+    - description
+    - ability_type_id
+3. ability_type
+    - id
+    - name
+4. alignment
+    - id
+    - name
+5. armor_class
+    - id
+    - natural
+    - parade
+    - dodge
+    - size
+6. bloodline
+    - id
+    - name
+7. bonus_type
+    - id
+    - name
+8. character_class
+    - id
+    - name
+9. character
+    - id
+    - user_id
+    - name
+    - race_id
+    - predilection_class_id
+    - alignment_id
+    - religion
+    - age
+    - height
+    - weight
+    - gender
+    - origine_location
+    - haire
+    - eyes
+    - skin
+    - string_hand
+    - personality
+    - goal
+    - background
+    - exploration_id
+    - progression_id
+    - combat_id
+    - middle_load
+    - heavy_load
+    - max_load
+    - wealth_id
+    - created_at
+    - updated_at
+10. combat
+    - id
+    - character_id
+    - bba_1
+    - bba_2
+    - bba_3
+    - bba_4
+    - armor_class_id
+11. domain
+    - id
+    - name
+12. exploration
+    - id
+    - walkig
+    - swimming
+    - climbing
+    - flying
+    - night_vision
+    - dark_vision
+13. ground
+    - id
+    - name
+14. item
+    - id
+    - character_id
+    - name
+    - description
+    - item_type_id
+    - weight
+    - price
+    - armor_class
+    - skill_penalty
+    - max_dexterity
+    - spell_penalty
+    - equiped
+    - count
+15. language
+    - id
+    - name
+16. magic_stat
+    - id
+    - character_id
+    - level
+17. progression
+    - id
+    - level
+    - experience
+    - experience_curve
+    - caster_level
+18. race
+    - id
+    - name
+19. resistance
+    - id
+    - character_id
+    - resistance_type_id
+20. resistance_type
+    - id
+    - name
+21. school
+    - id
+    - name
+22. skill
+    - id
+    - character_id
+    - custom_name
+    - level
+    - skill_type_id
+    - class_skill
+23. skill_type
+    - id
+    - name
+    - armor_penalty
+    - attribute_type_id
+24. spell
+    - id
+    - character_id
+    - name
+    - description
+    - level
+    - school
+    - casting_time
+    - range
+    - saving_throw
+    - compound
+    - magic_resist
+    - duration
+    - zone
+25. weapon
+    - id
+    - character_id
+    - name
+    - alteration_bonus
+    - critical
+    - range
+    - type
+    - description
+    - attribute_type_id
+    - damage
+    - equiped
+26. attribute
+    - id
+    - character_id
+    - attribute_type_id
+27. attribute_type
+    - id
+    - name
+28. basic_combat_stat
+    - id
+    - combat_id
+    - basic_combat_stat_type_id
+29. basic_combat_stat_type
+    - id
+    - name
+30. bonus
+    - id
+    - value
+    - description
+    - situationnal
+    - bonus_type_id
+    - source_id
+31. item_type
+    - id
+    - name
+32. martial_skill
+    - id
+    - character_id
+    - common
+    - war
+    - exotic
+    - light
+    - heavy
+    - midwheight
+    - shield
+    - pavois
+33. saving_throws
+    - id
+    - combat_id
+    - saving_throws_type_id
+34. saving_throws_type
+    - id
+    - name
+35. wealth
+    - id
+    - character_id
+    - copper
+    - silver
+    - gold
+    - platinum
+
+### Associative tables
+
+1. character_bloodline
+2. character_character_class
+3. character_domaine
+4. character_ground
+5. character_language
+6. character_school
